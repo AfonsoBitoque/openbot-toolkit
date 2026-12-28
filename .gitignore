@@ -1,0 +1,13 @@
+data/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.p8
+*.pem
+*.key
