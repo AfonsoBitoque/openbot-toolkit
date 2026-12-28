@@ -48,5 +48,29 @@ Ferramentas CLI determinísticas (Python 3 stdlib, saída JSON) e skills partilh
 - `cli-ualg-ucs-e-revisao-espacada` — receita de uso do `uc_cli.py` e `srs_cli.py`.
 - `trilhos-de-estudo-lock-in` — criação de trilhos de estudo do zero para o Lock-In OS.
 
+## Configuração e uso
+Todas as ferramentas funcionam sem caminhos fixos de máquina: por omissão, as bases SQLite são criadas em `tools/data/` e os diretórios de feeds/exportação são relativos à raiz do repositório (`../lockin-feed`, etc.).
+
+Para apontar para outros caminhos na tua máquina, usa `--db` (antes do subcomando) ou estas variáveis de ambiente:
+
+| Variável | Omissão | Ferramenta |
+| --- | --- | --- |
+| `APP_QUEUE_DB` | `tools/data/app_queue.sqlite` | `app_queue.py` |
+| `UC_DB_PATH` | `tools/data/academic.sqlite` | `uc_cli.py` |
+| `SRS_DB_PATH` | `tools/data/srs.sqlite` | `srs_cli.py` |
+| `READING_VAULT_DB` | `tools/data/reading_vault.sqlite` | `reading_vault.py` |
+| `EXPENSES_DB` | `tools/data/expenses.sqlite` | `expenses_cli.py` |
+| `OPENBOT_FEED_DIR` | `./lockin-feed` | `zeloing_feeds.py`, `lockin_bridge.py`, `ops_health.py` |
+| `OPENBOT_EXPORT_DIR` | `./lockin-export` | `lockin_bridge.py` |
+| `OPENBOT_REQUESTS_DIR` | `./lockin-requests` | `lockin_bridge.py` |
+| `OPENBOT_EXPORT_STATE` | `./lockin-export/state_export.json` | `ops_health.py` |
+
+Exemplo rápido:
+```bash
+python3 tools/ops_health.py all
+python3 tools/app_queue.py --help
+```
+
 ## Notas de segurança
 - Não inclui bases SQLite (`data/`), logs, `.env`, tokens nem chaves `.p8`.
+- Os caminhos pessoais locais foram substituídos por caminhos relativos e variáveis de ambiente.

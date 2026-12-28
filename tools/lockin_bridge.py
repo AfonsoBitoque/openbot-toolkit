@@ -24,9 +24,9 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import unquote, urlparse
 
-FEEDS_DIR = Path("/Users/afonsobitoque/OpenBot/Shared/lockin-feed")
-EXPORT_DIR = Path("/Users/afonsobitoque/OpenBot/Shared/lockin-export")
-REQUESTS_DIR = Path("/Users/afonsobitoque/OpenBot/Shared/lockin-requests")
+FEEDS_DIR = Path(os.environ.get("OPENBOT_FEED_DIR", Path(__file__).resolve().parent.parent / "lockin-feed"))
+EXPORT_DIR = Path(os.environ.get("OPENBOT_EXPORT_DIR", Path(__file__).resolve().parent.parent / "lockin-export"))
+REQUESTS_DIR = Path(os.environ.get("OPENBOT_REQUESTS_DIR", Path(__file__).resolve().parent.parent / "lockin-requests"))
 QUEUE_PATH = REQUESTS_DIR / "queue.json"
 TOKEN_PATH = Path.home() / ".config" / "lockin-bridge" / "token"
 QUEUE_LOCK = threading.Lock()

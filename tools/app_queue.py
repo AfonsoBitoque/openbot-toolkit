@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-DEFAULT_DB_PATH = Path("/Users/afonsobitoque/OpenBot/Shared/tools/data/app_queue.sqlite")
+DEFAULT_DB_PATH = Path(os.environ.get("APP_QUEUE_DB", Path(__file__).resolve().parent / "data" / "app_queue.sqlite"))
 VALID_STATUSES = (
     "backlog",
     "spec",

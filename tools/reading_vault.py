@@ -2,6 +2,7 @@
 """Arquivo local de links e leituras (SQLite + FTS5, saida JSON)."""
 
 from __future__ import annotations
+import os
 
 import argparse
 import json
@@ -10,7 +11,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-DEFAULT_DB = Path("/Users/afonsobitoque/OpenBot/Shared/tools/data/reading_vault.sqlite")
+DEFAULT_DB = Path(os.environ.get("READING_VAULT_DB", Path(__file__).resolve().parent / "data" / "reading_vault.sqlite"))
 
 
 def connect_db(db_path: Path) -> sqlite3.Connection:

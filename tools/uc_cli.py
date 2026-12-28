@@ -13,7 +13,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Any
 
-DEFAULT_DB_PATH = Path("/Users/afonsobitoque/OpenBot/Shared/tools/data/academic.sqlite")
+DEFAULT_DB_PATH = Path(os.environ.get("UC_DB_PATH", Path(__file__).resolve().parent / "data" / "academic.sqlite"))
 VALID_TASK_TYPES = ("entrega", "frequencia", "exame", "projeto", "outro")
 VALID_TASK_STATUSES = ("pending", "in_progress", "done")
 

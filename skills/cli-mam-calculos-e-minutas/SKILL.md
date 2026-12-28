@@ -6,7 +6,7 @@ example-prompt: Calcula os prazos de convocatória para uma Assembleia Magna mar
 
 # CLIs da MAM (`mam_calc.py` e `mam_docs.py`)
 
-Ambas as ferramentas estão em `/Users/afonsobitoque/OpenBot/Shared/tools/` (Python 3.11 stdlib, saída JSON).
+Ambas as ferramentas estão em `tools/` (Python 3.11 stdlib, saída JSON).
 
 ## Quando usar cada uma
 - `mam_calc.py`:

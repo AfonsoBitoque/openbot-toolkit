@@ -2,6 +2,7 @@
 """Saúde rápida de serviços e ferramentas locais (JSON, stdlib only)."""
 
 from __future__ import annotations
+import os
 
 import argparse
 import json
@@ -33,8 +34,8 @@ TOOL_NAMES = (
     "docker",
 )
 
-LOCKIN_FEED = Path("/Users/afonsobitoque/OpenBot/Shared/lockin-feed")
-LOCKIN_EXPORT_STATE = Path("/Users/afonsobitoque/OpenBot/Shared/lockin-export/state_export.json")
+LOCKIN_FEED = Path(os.environ.get("OPENBOT_FEED_DIR", Path(__file__).resolve().parent.parent / "lockin-feed"))
+LOCKIN_EXPORT_STATE = Path(os.environ.get("OPENBOT_EXPORT_STATE", Path(__file__).resolve().parent.parent / "lockin-export" / "state_export.json"))
 
 
 def json_out(payload: dict[str, Any], exit_code: int = 0) -> int:

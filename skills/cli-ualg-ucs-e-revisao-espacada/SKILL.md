@@ -6,16 +6,16 @@ example-prompt: Lista as minhas tarefas académicas por prioridade e verifica qu
 
 # CLIs Académicas (`uc_cli.py` e `srs_cli.py`)
 
-Ambas as ferramentas estão em `/Users/afonsobitoque/OpenBot/Shared/tools/` (Python 3.11 stdlib, SQLite local, saída JSON).
+Ambas as ferramentas estão em `tools/` (Python 3.11 stdlib, SQLite local, saída JSON).
 
 ## `uc_cli.py` (UCs e entregas)
 - Subcomandos: `add-uc`, `list-ucs`, `add-task`, `list-tasks`, `done`, `import-ics`.
-- Base por omissão: `/Users/afonsobitoque/OpenBot/Shared/tools/data/academic.sqlite` (ou `--db` / `$UC_DB_PATH`).
+- Base por omissão: `tools/data/academic.sqlite` (ou `--db` / `$UC_DB_PATH`).
 - Ordena tarefas automaticamente por urgência e peso na nota.
 
 ## `srs_cli.py` (Repetição espaçada SM-2)
 - Subcomandos: `add`, `due`, `review`, `stats`.
-- Base por omissão: `/Users/afonsobitoque/OpenBot/Shared/tools/data/srs.sqlite` (ou `--db` / `$SRS_DB_PATH`).
+- Base por omissão: `tools/data/srs.sqlite` (ou `--db` / `$SRS_DB_PATH`).
 
 ## Procedimento
 1. Confirma flags exatas com `--help` antes de escrever comandos novos.

@@ -2,6 +2,7 @@
 """Gestor local de despesas pessoais (SQLite + CSV, saida JSON)."""
 
 from __future__ import annotations
+import os
 
 import argparse
 import csv
@@ -10,7 +11,7 @@ import sqlite3
 import sys
 from pathlib import Path
 
-DEFAULT_DB = Path("/Users/afonsobitoque/OpenBot/Shared/tools/data/expenses.sqlite")
+DEFAULT_DB = Path(os.environ.get("EXPENSES_DB", Path(__file__).resolve().parent / "data" / "expenses.sqlite"))
 
 
 def connect_db(db_path: Path) -> sqlite3.Connection:

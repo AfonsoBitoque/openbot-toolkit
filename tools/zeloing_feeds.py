@@ -2,6 +2,7 @@
 """Validação de feeds JSON Zeloing (stdlib, JSON) — alinhado com store.py e FeedModels.swift."""
 
 from __future__ import annotations
+import os
 
 import argparse
 import json
@@ -11,7 +12,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
-DEFAULT_FEED_DIR = Path("/Users/afonsobitoque/OpenBot/Shared/lockin-feed")
+DEFAULT_FEED_DIR = Path(os.environ.get("OPENBOT_FEED_DIR", Path(__file__).resolve().parent.parent / "lockin-feed"))
 
 FEED_FILES = (
     "agents_tasks.json",

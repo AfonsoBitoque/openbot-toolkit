@@ -12,7 +12,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
-DEFAULT_DB_PATH = Path("/Users/afonsobitoque/OpenBot/Shared/tools/data/srs.sqlite")
+DEFAULT_DB_PATH = Path(os.environ.get("SRS_DB_PATH", Path(__file__).resolve().parent / "data" / "srs.sqlite"))
 
 
 def now_iso() -> str:
