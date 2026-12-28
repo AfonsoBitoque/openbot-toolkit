@@ -5,8 +5,6 @@ Todas as ferramentas estão em Python 3.11 (stdlib apenas, sem dependências ext
 | Ferramenta | Autor | Para que serve | Subcomandos principais |
 | --- | --- | --- | --- |
 | `doc_index.py` | DevOps Local | Indexador SQLite FTS5 e manifest de pastas (`.md`/`.txt` indexados; PDFs ficam no manifest sem `pdftotext`). Preserva `Artigo N.º` em `section`. | `index`, `search`, `manifest`, `stats` |
-| `mam_calc.py` | PresiDaMAM | Calculadora estatutária determinística (AAUAlg, escritura 13-09-2023) com `base_estatutaria` ou `"nao_confirmado"`. | `quorum`, `prazos`, `hondt` |
-| `mam_docs.py` | SecretárioDaMAM | Gerador de rascunhos oficiais MAM em Markdown (PT-PT formal) com validação de campos obrigatórios. | `list-templates`, `sample`, `render` |
 | `uc_cli.py` | F Student | Gestor académico local (SQLite) com prioridade por urgência + peso na nota e importação `.ics`. | `add-uc`, `list-ucs`, `add-task`, `list-tasks`, `done`, `import-ics` |
 | `srs_cli.py` | F Student | Motor local de repetição espaçada (SM-2, SQLite). | `add`, `due`, `review`, `stats` |
 | `reading_vault.py` | Mafalda | Arquivo local de links e leituras (SQLite + FTS5) com exportação Markdown compatível com Obsidian. | `add`, `search`, `list`, `mark`, `export-md` |
@@ -19,11 +17,9 @@ Todas as ferramentas estão em Python 3.11 (stdlib apenas, sem dependências ext
 | `ops_health.py` | Composer | Diagnóstico rápido em JSON de portas locais (`8787`, `8790`, `8795`, `27124`), ferramentas, disco e feeds Zeloing. | `all`, `ports`, `tools`, `disk`, `feeds` |
 | `zeloing_feeds.py` | Composer | Validador dos feeds JSON do Zeloing (`FeedModels.swift` / `store.py`) antes de sincronizar para o iPhone. | `validate`, `check-file`, `summary` |
 
-## Dados gerados (`Shared/tools/data/`)
-- `aree-manifest.json` e `aree-index.sqlite`: inventário (32 ficheiros) e índice FTS5 (23 ficheiros `.md`/`.txt`, 16.184 linhas) de `PresiDaMAM/AREE`.
-- As restantes bases SQLite (`academic.sqlite`, `srs.sqlite`, `reading_vault.sqlite`, `expenses.sqlite`, `app_queue.sqlite`) são criadas automaticamente na primeira utilização ou podem ser redirecionadas com `--db` (antes do subcomando).
+## Dados gerados (`tools/data/`)
+- As bases SQLite (`academic.sqlite`, `srs.sqlite`, `reading_vault.sqlite`, `expenses.sqlite`, `app_queue.sqlite`) são criadas automaticamente na primeira utilização ou podem ser redirecionadas com `--db` (antes do subcomando).
 
 ## Estado do ambiente
 - **`poppler`** (`pdftotext`, `pdfinfo`, `pdfunite`) e **`gh`** (autenticado em `github.com`) instalados via Homebrew.
 - **`docker`** não está instalado no Mac mini.
-- **Estatutos:** nenhum ficheiro em `AREE` ou `MAM_OPS` foi alterado pelas ferramentas.

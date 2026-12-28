@@ -1,7 +1,7 @@
 ---
 name: CLI doc_index (Índice Documental)
 description: Como indexar, gerar manifest e pesquisar documentos locais (Markdown, texto e PDFs após instalar poppler) usando `tools/doc_index.py` sem alterar ficheiros originais.
-example-prompt: Pesquisa no índice de documentos AREE todas as ocorrências sobre quórum da Assembleia Magna.
+example-prompt: Pesquisa no índice de documentos todas as ocorrências sobre arquitetura de software.
 ---
 
 # CLI `doc_index.py`

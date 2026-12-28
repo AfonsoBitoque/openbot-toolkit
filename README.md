@@ -25,12 +25,6 @@ Ferramentas CLI determinísticas (Python 3 stdlib, saída JSON) e skills partilh
 | `reading_vault.py` | Arquivo local de links e leituras com pesquisa FTS5 e export Markdown. |
 | `expenses_cli.py` | Gestor local de despesas pessoais com importação CSV. |
 
-### Associativismo (AAUAlg / MAM)
-| Ferramenta | Para que serve |
-| --- | --- |
-| `mam_calc.py` | Calculadora estatutária determinística (quóruns, prazos e método de Hondt). |
-| `mam_docs.py` | Gerador de minutas e rascunhos oficiais da MAM em Markdown (PT-PT formal). |
-
 ## Skills (`skills/`)
 
 ### Design & UI/UX
@@ -44,7 +38,6 @@ Ferramentas CLI determinísticas (Python 3 stdlib, saída JSON) e skills partilh
 ### Engenharia & Fluxos
 - `desenvolvimento-de-apps-com-composer` — fluxo obrigatório de desenvolvimento sequencial de apps.
 - `cli-doc-index-indice-documental` — receita de uso do `doc_index.py`.
-- `cli-mam-calculos-e-minutas` — receita de uso do `mam_calc.py` e `mam_docs.py`.
 - `cli-ualg-ucs-e-revisao-espacada` — receita de uso do `uc_cli.py` e `srs_cli.py`.
 - `trilhos-de-estudo-lock-in` — criação de trilhos de estudo do zero para o Lock-In OS.
 
